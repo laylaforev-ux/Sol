@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sol</string>
+    <string name="welcome_title">¡Bienvenido a Sol!</string>
+    <string name="welcome_subtitle">Asistente de voz 100% libre y offline</string>
+    <string name="next">Siguiente</string>
+    <string name="permit">Permitir</string>
+    <string name="permission_microphone">Micrófono</string>
+    <string name="permission_microphone_desc">Para reconocer su voz (offline con Vosk)</string>
+    <string name="permission_contacts">Contactos</string>
+    <string name="permission_contacts_desc">Para llamar a sus contactos</string>
+    <string name="permission_phone">Teléfono</string>
+    <string name="permission_phone_desc">Para hacer llamadas telefónicas</string>
+    <string name="permission_overlay">Superposición</string>
+    <string name="permission_overlay_desc">Para mostrar UI flotante sobre otras apps</string>
+    <string name="permission_battery">Optimización de batería</string>
+    <string name="permission_battery_desc">Mantener servicio activo en segundo plano</string>
+    <string name="assistant_listening">Escuchando...</string>
+    <string name="assistant_prompt">Diga su comando</string>
+    <string name="cancel">Cancelar</string>
+    <string name="send">Enviar</string>
+    <string name="toast_listening">Escuchando... diga su comando</string>
+    <string name="toast_permission_denied">Algunos permisos denegados - funciones limitadas</string>
+    <string name="download">Descargar</string>
+    <string name="skip_download">Saltar descarga</string>
+    <string name="download_models">Descargar modelos</string>
+    <string name="settings_title">Configuración de Sol</string>
+    <string name="voice_model">Modelo de voz</string>
+    <string name="select_vosk_model">Seleccionar modelo Vosk</string>
+    <string name="llama_model">Modelo LLM (llama.cpp)</string>
+    <string name="select_llama_model">Seleccionar modelo GGUF</string>
+    <string name="api_endpoint">Endpoint API (opcional)</string>
+    <string name="language">Idioma</string>
+    <string name="spanish">Español</string>
+    <string name="english">Inglés</string>
+    <string name="save_settings">Guardar configuración</string>
+    <string name="command_history">Historial de comandos</string>
+    <string name="clear_history">Borrar historial</string>
+    <string name="about_app">Acerca de Sol</string>
+    <string name="version">Versión %1$s</string>
+    <string name="opensource">Código abierto bajo GPLv3</string>
+    <string name="privacy">Procesamiento 100% local (excepto API opcional)</string>
+</resources>

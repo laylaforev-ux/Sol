@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        android:title="@string/voice_model"
+        android:icon="@drawable/ic_microphone">
+
+        <ListPreference
+            android:key="vosk_model"
+            android:title="@string/select_vosk_model"
+            android:summary="@string/download_models"
+            android:entries="@array/vosk_models"
+            android:entryValues="@array/vosk_models"
+            android:defaultValue="es"
+            app:useSimpleSummaryProvider="true" />
+
+        <Preference
+            android:key="download_vosk"
+            android:title="@string/download_models"
+            android:summary="Descargar modelo de español (~50MB)"
+            android:icon="@drawable/ic_download" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/llama_model"
+        android:icon="@drawable/ic_language">
+
+        <ListPreference
+            android:key="llama_model"
+            android:title="@string/select_llama_model"
+            android:entries="@array/llama_models"
+            android:entryValues="@array/llama_models"
+            android:defaultValue="llama-3.1-8b"
+            app:useSimpleSummaryProvider="true" />
+
+        <Preference
+            android:key="download_llama"
+            android:title="@string/download_models"
+            android:summary="Descargar modelo GGUF (~200MB)"
+            android:icon="@drawable/ic_download" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/api_endpoint"
+        android:icon="@drawable/ic_cloud">
+
+        <EditTextPreference
+            android:key="api_url"
+            android:title="@string/enter_api_url"
+            android:summary="Ollama, servidor propio, etc."
+            android:inputType="textUri"
+            android:defaultValue="http://localhost:11434"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            android:key="api_key"
+            android:title="@string/enter_api_key"
+            android:summary="Clave API (opcional)"
+            android:inputType="password"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            android:key="use_api_fallback"
+            android:title="Usar API como fallback"
+            android:summary="Si modelo offline falla, intentar con API"
+            android:defaultValue="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/language"
+        android:icon="@drawable/ic_translate">
+
+        <ListPreference
+            android:key="language"
+            android:title="@string/language"
+            android:entries="@array/languages"
+            android:entryValues="@array/languages"
+            android:defaultValue="es"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
