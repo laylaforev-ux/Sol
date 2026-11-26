@@ -1,0 +1,134 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed.
+
+Preamble
+The GNU General Public License is a free, copyleft license for
+software and other kinds of works.
+
+The licenses for most software and other practical works are designed
+to take away your freedom to share and change the works. By contrast,
+the GNU General Public License is intended to guarantee your freedom to
+share and change all versions of a program--to make sure the software
+is free for all its users.
+
+This General Public License applies to most of the Free Software
+Foundation's software and to any other work whose authors commit to
+using it. Some other Free Software Foundation software is covered by
+the GNU Lesser General Public License instead.  Please note that the
+GNU Lesser General Public License is a different license and has
+dly different requirements.
+
+The intent of this license is to make a manual, textbook, or
+programmer's manual, or other functional and useful document free in
+the sense of freedom: to assure everyone the effective freedom to
+circle of users and redistributors, who then can receive, should
+receive, it and make further copies and distributions.
+
+Everyone is permitted to copy and distribute verbatim copies of this
+license document, but changing it is not allowed.
+
+### Terms and Conditions for Copying, Distribution and Modification
+
+0. Definitions.
+"This License" refers to version 3 of the GNU General Public License.
+
+"Copyright Holder" is the entity that granted you the rights under this
+License.
+
+"Original Work" is the work of authorship claimed by the Copyright
+Holder as part of this License.
+
+"Derivative Works" are works based upon the Original Work, including
+works that may be modified, transformed, or built upon the Original
+Work, such as compilations, instructional materials, and
+collections.
+
+"Distribution" means conveying copies or representations of the
+Original Work to the public.
+
+"Public License Version" is license attributes granted by the Copyright
+Holder to designate or describe a License Applicable to the Original Work.
+
+"Source Code" means the preferred form of the Original Work for making
+modifications, including any associated documentation files.
+
+"Object Code" means any non-source version of the Original Work.
+
+"Covered Work" means either the Original Work or any Derivative Work.
+
+"License Elements" means license attributes that create a License
+Applicable to the Original Work.  These may include the designation
+by the Copyright Holder of the specific License version by which the
+Original Work is distributed, or other designation that identifies the
+License Applicable to the Original Work.
+
+"License Applicable to the Original Work" is the License designated by
+License Elements that are applicable to the Original Work.
+
+"Modifications" means any change to the Original Work that creates a
+new version or instance of the Original Work.
+
+"Corresponding Source" means:
+
+  - In the case of a work that is an executable linked with a
+    library containing a covered function, the Corresponding Source is
+    the combination of the source code for the work and the source code
+    for the library that defines the covered function.
+
+  - In the case of a work that is an executable that contains a
+covered function, the Corresponding Source is the source code for the
+work.
+
+  - In the case of a work that is a compilation, the Corresponding
+    Source is the source code for the work plus any associated
+    documentation files.
+
+  - In the case of a work that is a literary work, the Corresponding
+    Source is the source code for the work plus any associated
+    documentation files.
+
+"Corresponding Binary" means a binary form of the Corresponding Source
+that is made available for download from the Copyright Holder's site
+or from a location specified in the Corresponding Source.
+
+"Distribution of a Corresponding Binary" means Distribution of a
+binary that is made available for download from the Copyright Holder's
+sit e or from a location specified in the Corresponding Source.
+
+"Source Distribution" means Distribution of the Source Code form of the
+Original Work plus any accompanying documentation files.
+
+"Binary Distribution" means Distribution of the Object Code form of the
+Original Work.
+
+"Distribution of a Covered Work" means Distribution of the Source Code,
+Object Code, or both, of the Covered Work.
+
+"Distribution Medium" means a physical or electronic medium, other than
+a communication line, that is used to Distribute copies or
+representations of the Original Work.
+
+"Effective Technological Measures" means those measures that, in the
+absence of proper authority, may not be circumvented under laws
+limiting circumvention of such measures, such as requirements that
+all copies of a work distributed in a tangible medium be accompanied
+by a written offer to provide the Source Code to recipients of the
+Object Code or copies of a work distributed in a tangible medium
+be accompanied by a written offer to provide the Source Code to
+recipients of the Object Code.
+
+"Further Restrictions" means restrictions or conditions imposed by
+persons other than the Copyright Holder through patents, trademarks,
+or copyright notices that limit the use, modification, distribution, or
+public display of the Original Work.
+
+"License Elements" means license attributes that create a License
+Applicable to the Original Work.  These may include the designation
+by the Copyright Holder of the specific License version by which the
+Original Work is distributed, or other designation that identifies the
+License Applicable to the Original Work.
+
+[continued...]

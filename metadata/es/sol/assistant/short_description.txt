@@ -1,0 +1,1 @@
+Asistente de voz 100% libre y offline. Funciona con Vosk para reconocimiento y llama.cpp para procesamiento de lenguaje. Sin Google Play Services, sin Firebase, sin analíticas.

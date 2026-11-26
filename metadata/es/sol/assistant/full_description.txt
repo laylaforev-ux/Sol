@@ -1,0 +1,24 @@
+¡Bienvenido a Sol! Asistente de voz 100% libre y abierto para Android.
+
+**Características principales:**
+- Activación por voz con "Hey Sol"
+- Interfaz flotante siempre disponible (como Google Assistant)
+- Funciona completamente offline con Vosk para reconocimiento de voz
+- Procesamiento de lenguaje con llama.cpp (modelos descargables)
+- Text-to-speech nativo en español
+- Se puede establecer como asistente predeterminado del sistema
+- Compatible con dispositivos sin Google Play Services
+
+**Comandos soportados:**
+- "Abrir WhatsApp", "Abrir la cámara"
+- "¿Qué hora es?", "¿Qué tiempo hace?"
+- "Buscar en la web [consulta]"
+- Poner alarmas y temporizadores
+- Llamar contactos, enviar mensajes
+- Controlar WiFi/Bluetooth, volumen, linterna
+
+**Privacidad:** Todo el procesamiento ocurre localmente. Opción para usar endpoints OpenAI-compatibles con URL/clave propia.
+
+**Licencia:** GPLv3 - todo el código es libre y abierto.
+
+**Requisitos:** Android 6.0 (API 26+) recomendado, 2GB RAM mínimo para modelos.

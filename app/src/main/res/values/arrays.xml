@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="vosk_models">
+        <item>es</item>
+        <item>en</item>
+    </array>
+    <array name="llama_models">
+        <item>llama-3.1-8b</item>
+        <item>llama-3.1-13b</item>
+        <item>mistral-7b</item>
+        <item>phi-3-mini</item>
+    </array>
+    <array name="languages">
+        <item>es</item>
+        <item>en</item>
+    </array>
+</resources>
